@@ -1,0 +1,1856 @@
+{
+  "titulo": "Acervo de Jogos Digitais",
+  "curso": "CST em Jogos Digitais (EAD, 100% online)",
+  "verificado_em": "2026-12-01",
+  "eixos": [
+    {
+      "id": "E1",
+      "nome": "Game Design, Mecânicas e Física",
+      "origem": "proposta"
+    },
+    {
+      "id": "E2",
+      "nome": "Level Design, Puzzles e Tutoriais Invisíveis",
+      "origem": "proposta"
+    },
+    {
+      "id": "E3",
+      "nome": "Narrativa Interativa e Direção de Arte",
+      "origem": "proposta"
+    },
+    {
+      "id": "E4",
+      "nome": "UX/UI, Acessibilidade e Jogos Sérios",
+      "origem": "proposta"
+    },
+    {
+      "id": "E5",
+      "nome": "Demos Técnicas de Engines (Unreal, Unity, Godot)",
+      "origem": "proposta"
+    },
+    {
+      "id": "E6",
+      "nome": "Programação, Algoritmos e IA",
+      "origem": "novo"
+    },
+    {
+      "id": "E7",
+      "nome": "Multiplayer, Dados, Negócios e Otimização",
+      "origem": "novo"
+    },
+    {
+      "id": "E8",
+      "nome": "Áudio, Ritmo e Animação",
+      "origem": "novo"
+    }
+  ],
+  "disciplinas": [
+    {
+      "codigo": "AC",
+      "nome": "Atividades Complementares",
+      "semestre": 0,
+      "grupo": ""
+    },
+    {
+      "codigo": "CDG",
+      "nome": "Criação e Desenvolvimento de Games",
+      "semestre": 1,
+      "grupo": ""
+    },
+    {
+      "codigo": "GPSE",
+      "nome": "Gestão de Projetos de Sistemas de Entretenimento",
+      "semestre": 1,
+      "grupo": ""
+    },
+    {
+      "codigo": "RMP",
+      "nome": "Roteiros e Modelagem de Personagens",
+      "semestre": 1,
+      "grupo": ""
+    },
+    {
+      "codigo": "PROT",
+      "nome": "Prototipação em Jogos Digitais",
+      "semestre": 1,
+      "grupo": ""
+    },
+    {
+      "codigo": "FAJ",
+      "nome": "Ferramentas de Autoria para Jogos Digitais",
+      "semestre": 1,
+      "grupo": ""
+    },
+    {
+      "codigo": "LMC",
+      "nome": "Lógica e Matemática Computacional",
+      "semestre": 2,
+      "grupo": ""
+    },
+    {
+      "codigo": "FIS",
+      "nome": "Física Aplicada em Jogos Digitais",
+      "semestre": 2,
+      "grupo": ""
+    },
+    {
+      "codigo": "IDJ",
+      "nome": "Introdução ao Desenvolvimento de Jogos Digitais",
+      "semestre": 2,
+      "grupo": ""
+    },
+    {
+      "codigo": "ATP",
+      "nome": "Algoritmos e Técnicas de Programação",
+      "semestre": 2,
+      "grupo": ""
+    },
+    {
+      "codigo": "MA2D",
+      "nome": "Modelagem e Animação Digital 2D",
+      "semestre": 2,
+      "grupo": ""
+    },
+    {
+      "codigo": "FGD",
+      "nome": "Fundamentos de Game Design",
+      "semestre": 3,
+      "grupo": ""
+    },
+    {
+      "codigo": "POO",
+      "nome": "Programação Orientada a Objetos para Jogos",
+      "semestre": 3,
+      "grupo": ""
+    },
+    {
+      "codigo": "IMG",
+      "nome": "Introdução aos Motores Gráficos",
+      "semestre": 3,
+      "grupo": ""
+    },
+    {
+      "codigo": "DIV",
+      "nome": "Design de Interface Visual",
+      "semestre": 3,
+      "grupo": ""
+    },
+    {
+      "codigo": "UX",
+      "nome": "UX/UI, Playtest e Acessibilidade para Jogos",
+      "semestre": 3,
+      "grupo": ""
+    },
+    {
+      "codigo": "GP",
+      "nome": "Gestão de Projetos",
+      "semestre": 3,
+      "grupo": "Optativa I"
+    },
+    {
+      "codigo": "SIG",
+      "nome": "Sistemas de Informação Gerencial",
+      "semestre": 3,
+      "grupo": "Optativa I"
+    },
+    {
+      "codigo": "EMP",
+      "nome": "Empreendedorismo",
+      "semestre": 3,
+      "grupo": "Optativa I"
+    },
+    {
+      "codigo": "FIA",
+      "nome": "Fundamentos da Inteligência Artificial Aplicada",
+      "semestre": 3,
+      "grupo": "Optativa I"
+    },
+    {
+      "codigo": "PE1",
+      "nome": "Projeto de Extensão I - Jogos Digitais",
+      "semestre": 3,
+      "grupo": ""
+    },
+    {
+      "codigo": "PI1",
+      "nome": "Projeto Integrado I - Jogos Digitais",
+      "semestre": 3,
+      "grupo": ""
+    },
+    {
+      "codigo": "BD",
+      "nome": "Banco de Dados para Jogos Digitais",
+      "semestre": 4,
+      "grupo": ""
+    },
+    {
+      "codigo": "AUD",
+      "nome": "Edição de Áudio para Jogos Digitais",
+      "semestre": 4,
+      "grupo": ""
+    },
+    {
+      "codigo": "MA3D",
+      "nome": "Modelagem e Animação Digital 3D",
+      "semestre": 4,
+      "grupo": ""
+    },
+    {
+      "codigo": "AN",
+      "nome": "Analytics em Jogos",
+      "semestre": 4,
+      "grupo": ""
+    },
+    {
+      "codigo": "JS",
+      "nome": "Desenvolvimento de Jogos Sérios",
+      "semestre": 4,
+      "grupo": ""
+    },
+    {
+      "codigo": "PE2",
+      "nome": "Projeto de Extensão II - Jogos Digitais",
+      "semestre": 4,
+      "grupo": ""
+    },
+    {
+      "codigo": "TPJ",
+      "nome": "Técnicas de Programação para Jogos Digitais",
+      "semestre": 4,
+      "grupo": ""
+    },
+    {
+      "codigo": "OTM",
+      "nome": "Otimização de Jogos",
+      "semestre": 5,
+      "grupo": ""
+    },
+    {
+      "codigo": "IAJ",
+      "nome": "Inteligência Artificial para Jogos",
+      "semestre": 5,
+      "grupo": ""
+    },
+    {
+      "codigo": "ACJ",
+      "nome": "Arquiteturas de Comunicação para Jogos Digitais",
+      "semestre": 5,
+      "grupo": ""
+    },
+    {
+      "codigo": "MSL",
+      "nome": "Mecânicas, Sistemas e Level Design",
+      "semestre": 5,
+      "grupo": ""
+    },
+    {
+      "codigo": "ERER",
+      "nome": "Relações Étnico-Raciais, Direitos Humanos e Educação Ambiental",
+      "semestre": 5,
+      "grupo": ""
+    },
+    {
+      "codigo": "TE",
+      "nome": "Tecnologias Emergentes",
+      "semestre": 5,
+      "grupo": "Optativa II"
+    },
+    {
+      "codigo": "LIB",
+      "nome": "Libras - Língua Brasileira de Sinais",
+      "semestre": 5,
+      "grupo": "Optativa II"
+    },
+    {
+      "codigo": "PPD",
+      "nome": "Privacidade e Proteção de Dados",
+      "semestre": 5,
+      "grupo": "Optativa II"
+    },
+    {
+      "codigo": "DC",
+      "nome": "Direito Cibernético",
+      "semestre": 5,
+      "grupo": "Optativa II"
+    },
+    {
+      "codigo": "PI2",
+      "nome": "Projeto Integrado II - Jogos Digitais",
+      "semestre": 5,
+      "grupo": ""
+    }
+  ],
+  "jogos": [
+    {
+      "id": "celeste-classic-pico-8",
+      "nome": "Celeste Classic (PICO-8)",
+      "eixo": "E1",
+      "disciplinas": [
+        "PROT",
+        "FGD",
+        "FIS",
+        "CDG",
+        "FAJ"
+      ],
+      "o_que_e": "Protótipo original de Celeste, feito em 4 dias para o console virtual PICO-8.",
+      "foco": "Game feel, física de plataforma, coyote time e como prototipar com limitações de hardware.",
+      "link": "https://www.lexaloffle.com/bbs/?tid=2145",
+      "link_alt": "https://mattmakesgames.itch.io/celesteclassic",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "PICO-8 (Lua)",
+      "obs": "",
+      "origem": "proposta"
+    },
+    {
+      "id": "superhot-prototype-webgl",
+      "nome": "SUPERHOT (Prototype WebGL)",
+      "eixo": "E1",
+      "disciplinas": [
+        "PROT",
+        "FGD",
+        "MSL",
+        "CDG"
+      ],
+      "o_que_e": "Protótipo de game jam (7DFPS, 2013) em que o tempo só avança quando o jogador se move.",
+      "foco": "Inovação na mecânica central de um FPS, controle de tempo e design minimalista.",
+      "link": "https://superhotgame.com/play-prototype/",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "Unity (WebGL)",
+      "obs": "Somente navegador de computador.",
+      "origem": "proposta"
+    },
+    {
+      "id": "algodoo",
+      "nome": "Algodoo",
+      "eixo": "E1",
+      "disciplinas": [
+        "FIS",
+        "PROT",
+        "CDG"
+      ],
+      "o_que_e": "Sandbox de física 2D com corpos rígidos, molas, motores, fluidos e atrito.",
+      "foco": "Testar gravidade, colisão, restituição e atrito antes de implementar no motor; montar máquinas como protótipo de mecânica.",
+      "link": "https://www.algodoo.com",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "Gratuito para Windows e macOS; a versão para iPad é paga.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "qwop",
+      "nome": "QWOP",
+      "eixo": "E1",
+      "disciplinas": [
+        "FIS",
+        "FGD",
+        "UX"
+      ],
+      "o_que_e": "Corrida em que o jogador controla coxas e panturrilhas do atleta com 4 teclas.",
+      "foco": "Ragdoll como mecânica central; controle difícil de propósito como ponto de partida para discutir usabilidade.",
+      "link": "https://www.foddy.net/Athletics.html",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "line-rider",
+      "nome": "Line Rider",
+      "eixo": "E1",
+      "disciplinas": [
+        "FIS",
+        "FAJ",
+        "LMC"
+      ],
+      "o_que_e": "O jogador desenha uma pista e assiste um trenó percorrê-la sob a física do jogo.",
+      "foco": "Gravidade, momento e atrito; o jogador como autor de conteúdo.",
+      "link": "https://www.linerider.com",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "angry-birds-2",
+      "nome": "Angry Birds 2",
+      "eixo": "E1",
+      "disciplinas": [
+        "FIS",
+        "AN",
+        "EMP"
+      ],
+      "o_que_e": "Lançamento de projéteis contra estruturas destrutíveis.",
+      "foco": "Trajetória parabólica e corpos rígidos; monetização e eventos recorrentes em jogo mobile.",
+      "link": "https://www.angrybirds.com",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "",
+      "obs": "Tem compras no app.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "spelunky-classic-hd",
+      "nome": "Spelunky Classic HD",
+      "eixo": "E1",
+      "disciplinas": [
+        "MSL",
+        "IDJ",
+        "TPJ",
+        "MA2D"
+      ],
+      "o_que_e": "Plataforma roguelike 2D com fases geradas proceduralmente; versão modificada do Spelunky original (2008).",
+      "foco": "Geração procedural, sistemas que interagem entre si e leitura de código GameMaker aberto.",
+      "link": "https://yancharkin.itch.io/spelunky-classic-hd",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Pague quanto quiser",
+      "feito_com": "GameMaker",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "mindustry",
+      "nome": "Mindustry",
+      "eixo": "E1",
+      "disciplinas": [
+        "MSL",
+        "FGD",
+        "POO",
+        "ACJ"
+      ],
+      "o_que_e": "Automação de fábrica com tower defense e multiplayer por servidor.",
+      "foco": "Sistemas de produção encadeados, balanceamento e servidor dedicado; código aberto em Java.",
+      "link": "https://anuke.itch.io/mindustry",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Open source",
+      "feito_com": "Java (libGDX/Arc)",
+      "obs": "Gratuito no itch.io e no GitHub; as versões da Steam e da App Store são pagas.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "universal-paperclips",
+      "nome": "Universal Paperclips",
+      "eixo": "E1",
+      "disciplinas": [
+        "FGD",
+        "LMC",
+        "FIA",
+        "EMP"
+      ],
+      "o_que_e": "Jogo incremental em que o jogador é uma IA encarregada de produzir clipes de papel.",
+      "foco": "Economia incremental, curvas de crescimento e alinhamento de IA como tema.",
+      "link": "https://www.decisionproblem.com/paperclips/",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "JavaScript",
+      "obs": "Gratuito no navegador; as versões mobile são pagas.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "dwarf-fortress-versao-classica",
+      "nome": "Dwarf Fortress (versão clássica)",
+      "eixo": "E1",
+      "disciplinas": [
+        "MSL",
+        "IAJ",
+        "OTM"
+      ],
+      "o_que_e": "Simulação de colônia com mundo e história gerados proceduralmente.",
+      "foco": "Simulação emergente, geração procedural de história e custo de processamento de uma simulação grande.",
+      "link": "https://www.bay12games.com/dwarves/",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "A versão clássica (gráficos em texto) é gratuita; a versão da Steam é paga.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "baba-is-you-versao-da-game-jam",
+      "nome": "Baba Is You (versão da game jam)",
+      "eixo": "E2",
+      "disciplinas": [
+        "PROT",
+        "FGD",
+        "MSL",
+        "LMC"
+      ],
+      "o_que_e": "Puzzle em que as regras são blocos de texto no cenário que o jogador empurra para formar frases.",
+      "foco": "Lógica aplicada ao game design, sistemas flexíveis e regras como objetos do jogo; comparar com a versão comercial.",
+      "link": "https://hempuli.itch.io/baba-is-you",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Gratuito",
+      "feito_com": "Multimedia Fusion 2 + Lua",
+      "obs": "A versão da Nordic Game Jam 2017 é um download para Windows (2,7 MB), não roda no navegador. Tem editor de fases (tecla \\).",
+      "origem": "proposta"
+    },
+    {
+      "id": "a-dark-room",
+      "nome": "A Dark Room",
+      "eixo": "E2",
+      "disciplinas": [
+        "FGD",
+        "MSL",
+        "RMP",
+        "DIV"
+      ],
+      "o_que_e": "RPG em texto, em HTML5, que começa só com uma fogueira em um quarto escuro.",
+      "foco": "Pacing, sistemas que surgem aos poucos, loop de gameplay e tutorial invisível.",
+      "link": "https://adarkroom.doublespeakgames.com/",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "JavaScript",
+      "obs": "Gratuito no navegador; as versões mobile são pagas.",
+      "origem": "proposta"
+    },
+    {
+      "id": "2048",
+      "nome": "2048",
+      "eixo": "E2",
+      "disciplinas": [
+        "LMC",
+        "FGD",
+        "PROT",
+        "ATP"
+      ],
+      "o_que_e": "Puzzle de deslizar peças e somar potências de 2 em uma grade 4x4.",
+      "foco": "Matrizes, potências de 2 e estados; protótipo de fim de semana com código aberto em JavaScript.",
+      "link": "https://play2048.co",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Open source",
+      "feito_com": "JavaScript",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "euclidea",
+      "nome": "Euclidea",
+      "eixo": "E2",
+      "disciplinas": [
+        "LMC",
+        "MSL",
+        "UX"
+      ],
+      "o_que_e": "Puzzles de construção geométrica com régua e compasso.",
+      "foco": "Geometria aplicada (ângulos, bissetrizes), curva de dificuldade e ferramentas liberadas como recompensa.",
+      "link": "https://www.euclidea.xyz",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "",
+      "obs": "Parte das fases exige todas as estrelas ou compra no app.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "little-alchemy-2",
+      "nome": "Little Alchemy 2",
+      "eixo": "E2",
+      "disciplinas": [
+        "FGD",
+        "BD",
+        "LMC"
+      ],
+      "o_que_e": "Combine elementos para descobrir centenas de itens.",
+      "foco": "Grafo de combinações e sua modelagem em tabela (elemento A, elemento B, resultado).",
+      "link": "https://littlealchemy2.com",
+      "link_alt": "",
+      "plataformas": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "JavaScript",
+      "obs": "Dicas e pacotes extras são pagos.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "geometry-dash-lite",
+      "nome": "Geometry Dash Lite",
+      "eixo": "E2",
+      "disciplinas": [
+        "MSL",
+        "AUD",
+        "FGD"
+      ],
+      "o_que_e": "Plataforma de ritmo com fases sincronizadas à música.",
+      "foco": "Level design guiado pela música e versão Lite como amostra do jogo pago.",
+      "link": "https://www.robtopgames.com",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Gratuito",
+      "feito_com": "Cocos2d-x",
+      "obs": "Tem anúncios.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "florence",
+      "nome": "Florence",
+      "eixo": "E3",
+      "disciplinas": [
+        "RMP",
+        "DIV",
+        "UX"
+      ],
+      "o_que_e": "Narrativa sobre a vida de uma jovem contada por minijogos de interface, quase sem diálogos.",
+      "foco": "Narrativa por meio das mecânicas (ludonarrative alignment) e uso da UI para expressar emoção.",
+      "link": "https://annapurnainteractive.com/en/games/florence",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Pago",
+      "feito_com": "",
+      "obs": "Jogo pago (cerca de US$ 6 no PC). Sem versão gratuita: usar como estudo de caso por vídeo ou trocar por Emily is Away.",
+      "origem": "proposta"
+    },
+    {
+      "id": "depict1",
+      "nome": "Depict1",
+      "eixo": "E3",
+      "disciplinas": [
+        "RMP",
+        "FGD",
+        "UX"
+      ],
+      "o_que_e": "Plataforma em que o narrador mente para o jogador sobre o que botões e objetos fazem.",
+      "foco": "Narrador não confiável e psicologia do jogador.",
+      "link": "https://www.newgrounds.com/portal/view/546057",
+      "link_alt": "https://kpulv.itch.io/depict1",
+      "plataformas": [
+        "Web",
+        "Desktop"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "A versão do Newgrounds é Flash (roda via emulador Ruffle e pode travar). Alternativa: download gratuito para Windows no itch.io.",
+      "origem": "proposta"
+    },
+    {
+      "id": "emily-is-away",
+      "nome": "Emily is Away",
+      "eixo": "E3",
+      "disciplinas": [
+        "RMP",
+        "DIV",
+        "UX"
+      ],
+      "o_que_e": "História interativa contada pela interface de um mensageiro instantâneo dos anos 2000.",
+      "foco": "Interface diegética como narrativa e escolhas de diálogo com consequência limitada.",
+      "link": "https://store.steampowered.com/app/417860/Emily_is_Away/",
+      "link_alt": "https://kyleseeley23.itch.io/emilyisaway",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Gratuito",
+      "feito_com": "Unity",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "the-writer-will-do-something",
+      "nome": "The Writer Will Do Something",
+      "eixo": "E3",
+      "disciplinas": [
+        "RMP",
+        "GPSE",
+        "FAJ"
+      ],
+      "o_que_e": "Ficção interativa em que o jogador é o roteirista de um jogo AAA em crise.",
+      "foco": "Papel do roteirista na produção, conflitos de escopo e prazos; exemplo de obra feita em Twine.",
+      "link": "https://matthewseiji.itch.io/twwds",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "Twine",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "fallen-london",
+      "nome": "Fallen London",
+      "eixo": "E3",
+      "disciplinas": [
+        "RMP",
+        "BD",
+        "MSL"
+      ],
+      "o_que_e": "Ficção interativa no navegador baseada em qualidades (variáveis de estado do jogador).",
+      "foco": "Narrativa modular (storylets) e como modelar história como dados.",
+      "link": "https://www.fallenlondon.com",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Free-to-play",
+      "feito_com": "",
+      "obs": "Gratuito com conteúdo pago opcional; texto em inglês.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "huni-kuin-yube-baitana",
+      "nome": "Huni Kuin: Yube Baitana",
+      "eixo": "E3",
+      "disciplinas": [
+        "ERER",
+        "RMP",
+        "MA2D",
+        "JS"
+      ],
+      "o_que_e": "Plataforma 2D feito com o povo Huni Kuin (Kaxinawá) do Acre, com histórias, grafismos e cantos do povo.",
+      "foco": "Direção de arte baseada em grafismos indígenas, codesign com comunidade e representação cultural.",
+      "link": "https://huni-kuin.itch.io/hk",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Pague quanto quiser",
+      "feito_com": "",
+      "obs": "Tem português. Download de cerca de 330 MB.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "sort-the-court",
+      "nome": "Sort the Court!",
+      "eixo": "E4",
+      "disciplinas": [
+        "FGD",
+        "MSL",
+        "JS"
+      ],
+      "o_que_e": "O jogador é um rei que responde a pedidos apenas com Sim ou Não, alterando os recursos do reino.",
+      "foco": "Balanceamento de recursos e variáveis simples gerando ramificações de narrativa e de estado.",
+      "link": "https://graebor.itch.io/sort-the-court",
+      "link_alt": "",
+      "plataformas": [
+        "Web",
+        "Desktop"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Pague quanto quiser",
+      "feito_com": "Unity",
+      "obs": "O autor avisa que a versão web pode não rodar em sistemas mais novos; testar antes da aula.",
+      "origem": "proposta"
+    },
+    {
+      "id": "user-inyerface",
+      "nome": "User Inyerface",
+      "eixo": "E4",
+      "disciplinas": [
+        "UX",
+        "DIV"
+      ],
+      "o_que_e": "Formulário-jogo feito para usar de propósito as piores práticas de UI/UX.",
+      "foco": "O que não fazer em interface: usabilidade, acessibilidade e padrões enganosos.",
+      "link": "https://userinyerface.com/",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "",
+      "origem": "proposta"
+    },
+    {
+      "id": "a-blind-legend",
+      "nome": "A Blind Legend",
+      "eixo": "E4",
+      "disciplinas": [
+        "UX",
+        "AUD",
+        "JS"
+      ],
+      "o_que_e": "Ação e aventura sem imagem, jogada só pelo som binaural; acessível a pessoas cegas.",
+      "foco": "Acessibilidade para deficiência visual e áudio 3D como interface principal.",
+      "link": "https://apps.apple.com/app/id973483154",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "",
+      "obs": "Fones de ouvido obrigatórios. Classificação 12+ na App Store. Vidas extras são vendidas no app.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "librario-libras-para-todos",
+      "nome": "Librário: Libras para todos",
+      "eixo": "E4",
+      "disciplinas": [
+        "LIB",
+        "UX",
+        "JS",
+        "PE2"
+      ],
+      "o_que_e": "Jogo da memória e jogo do Saci com sinais de Libras.",
+      "foco": "Aprendizagem de Libras por jogo e análise de como os sinais são apresentados.",
+      "link": "https://librario.com.br",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "wordle-termo",
+      "nome": "Wordle / Termo",
+      "eixo": "E4",
+      "disciplinas": [
+        "UX",
+        "FGD",
+        "EMP",
+        "LMC"
+      ],
+      "o_que_e": "Adivinhar a palavra do dia em 6 tentativas. Termo é a versão em português.",
+      "foco": "Design mínimo, compartilhamento por emoji e o caso da compra do Wordle pelo New York Times (2022).",
+      "link": "https://www.nytimes.com/games/wordle/index.html",
+      "link_alt": "https://term.ooo",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "sky-children-of-the-light",
+      "nome": "Sky: Children of the Light",
+      "eixo": "E4",
+      "disciplinas": [
+        "UX",
+        "DIV",
+        "AUD"
+      ],
+      "o_que_e": "Aventura social em que desconhecidos cooperam com comunicação limitada.",
+      "foco": "Interação social sem texto livre (segurança), interface mínima e trilha que reage ao jogador.",
+      "link": "https://www.thatskygame.com",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS",
+        "Desktop"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "",
+      "obs": "Tem compras no app e interação com outros jogadores.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "hearthstone",
+      "nome": "Hearthstone",
+      "eixo": "E4",
+      "disciplinas": [
+        "DIV",
+        "UX",
+        "MSL"
+      ],
+      "o_que_e": "Jogo de cartas digital.",
+      "foco": "Feedback visual e sonoro das ações, legibilidade das cartas e tutorial inicial.",
+      "link": "https://hearthstone.blizzard.com",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS",
+        "Desktop"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "Unity",
+      "obs": "Vende pacotes de cartas aleatórias; bom ponto para discutir o ECA Digital (Lei 15.211/2025).",
+      "origem": "sugestao"
+    },
+    {
+      "id": "the-evolution-of-trust",
+      "nome": "The Evolution of Trust",
+      "eixo": "E4",
+      "disciplinas": [
+        "JS",
+        "FGD",
+        "LMC",
+        "PE1"
+      ],
+      "o_que_e": "Explicação interativa sobre teoria dos jogos e confiança (dilema do prisioneiro).",
+      "foco": "Jogo sério explicativo: ensinar um sistema pela interação com uma simulação de agentes.",
+      "link": "https://ncase.me/trust/",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "JavaScript",
+      "obs": "Tem tradução para português.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "parable-of-the-polygons",
+      "nome": "Parable of the Polygons",
+      "eixo": "E4",
+      "disciplinas": [
+        "JS",
+        "ERER"
+      ],
+      "o_que_e": "Simulação interativa sobre como pequenos vieses individuais produzem segregação.",
+      "foco": "Jogo sério sobre segregação (modelo de Schelling) como base para debate sobre relações étnico-raciais.",
+      "link": "https://ncase.me/polygons/",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "JavaScript",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "foldit",
+      "nome": "Foldit",
+      "eixo": "E4",
+      "disciplinas": [
+        "JS",
+        "AN"
+      ],
+      "o_que_e": "Puzzle de dobrar proteínas cujas soluções alimentam pesquisas científicas publicadas.",
+      "foco": "Ciência cidadã, crowdsourcing de soluções e tutorial de um domínio complexo.",
+      "link": "https://fold.it",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Gratuito",
+      "feito_com": "Rosetta",
+      "obs": "Exige criar conta.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "beecarbonize",
+      "nome": "Beecarbonize",
+      "eixo": "E4",
+      "disciplinas": [
+        "JS",
+        "ERER",
+        "MSL"
+      ],
+      "o_que_e": "Estratégia com cartas sobre redução de emissões de carbono, feita com especialistas em clima.",
+      "foco": "Educação ambiental e sistemas com retroalimentação (emissões, eventos, políticas).",
+      "link": "https://store.steampowered.com/app/2486750/Beecarbonize/",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Gratuito",
+      "feito_com": "Unity",
+      "obs": "Sem anúncios nem compras. Tem português.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "path-out",
+      "nome": "Path Out",
+      "eixo": "E4",
+      "disciplinas": [
+        "ERER",
+        "RMP",
+        "JS"
+      ],
+      "o_que_e": "Aventura autobiográfica de Abdullah Karam, que fugiu da guerra na Síria em 2014.",
+      "foco": "Direitos humanos, narrativa autobiográfica e vídeos do próprio autor comentando o jogo.",
+      "link": "https://store.steampowered.com/app/725980/Path_Out/",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Gratuito",
+      "feito_com": "RPG Maker",
+      "obs": "Cerca de 30 minutos. Retrata guerra e violência.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "plasticity",
+      "nome": "Plasticity",
+      "eixo": "E4",
+      "disciplinas": [
+        "ERER",
+        "JS",
+        "PI2"
+      ],
+      "o_que_e": "Puzzle-plataforma sobre um mundo tomado pelo plástico, feito por estudantes da USC.",
+      "foco": "Educação ambiental, escolhas com consequência e referência de escopo para projeto estudantil.",
+      "link": "https://store.steampowered.com/app/1069360/Plasticity/",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download médio",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "Windows, 3 GB e placa de vídeo dedicada simples. 20 a 40 minutos.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "preta-game-jam-prototipos",
+      "nome": "Preta Game Jam (protótipos)",
+      "eixo": "E4",
+      "disciplinas": [
+        "ERER",
+        "PROT",
+        "AC",
+        "PE1"
+      ],
+      "o_que_e": "Protótipos de uma game jam dedicada a temas e pessoas desenvolvedoras negras.",
+      "foco": "Representatividade, temas afro-brasileiros e escopo de game jam.",
+      "link": "https://preta-game-jam.itch.io/preta-game-jam-1",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "São protótipos; a qualidade varia.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "interland",
+      "nome": "Interland",
+      "eixo": "E4",
+      "disciplinas": [
+        "PPD",
+        "DC",
+        "JS",
+        "PE2"
+      ],
+      "o_que_e": "Jogo do Google sobre segurança e cidadania digital, com versão em português.",
+      "foco": "Phishing, senhas e exposição de dados; ponto de partida para discutir LGPD e público infantil.",
+      "link": "https://beinternetawesome.withgoogle.com/pt-br_br/interland",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "picoctf",
+      "nome": "picoCTF",
+      "eixo": "E4",
+      "disciplinas": [
+        "DC",
+        "PPD",
+        "ATP"
+      ],
+      "o_que_e": "Competição e plataforma de prática de segurança da informação no formato capture the flag.",
+      "foco": "Vulnerabilidades comuns, ética e limites legais da atuação em segurança.",
+      "link": "https://picoctf.org",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "Exige criar conta.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "demos-oficiais-da-godot-web",
+      "nome": "Demos oficiais da Godot (Web)",
+      "eixo": "E5",
+      "disciplinas": [
+        "IMG",
+        "POO",
+        "TPJ",
+        "IDJ"
+      ],
+      "o_que_e": "Projetos de demonstração da Godot Engine exportados para rodar no navegador.",
+      "foco": "Leitura de código, arquitetura de cenas (sistema de nós) e engenharia reversa a partir do projeto aberto.",
+      "link": "https://godotengine.github.io/godot-demo-projects/",
+      "link_alt": "https://github.com/godotengine/godot-demo-projects",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Open source",
+      "feito_com": "Godot (GDScript)",
+      "obs": "Link da proposta (Asset Library) trocado pela página de demos jogáveis; o código está no GitHub.",
+      "origem": "proposta"
+    },
+    {
+      "id": "unity-play",
+      "nome": "Unity Play",
+      "eixo": "E5",
+      "disciplinas": [
+        "IMG",
+        "PI1",
+        "PI2",
+        "PROT"
+      ],
+      "o_que_e": "Galeria oficial de jogos WebGL feitos com Unity por estudantes e desenvolvedores.",
+      "foco": "Comparar escopo de projetos acadêmicos e arquitetura baseada em componentes.",
+      "link": "https://play.unity.com/",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "Unity (WebGL)",
+      "obs": "",
+      "origem": "proposta"
+    },
+    {
+      "id": "pico-8-education-edition",
+      "nome": "PICO-8 Education Edition",
+      "eixo": "E5",
+      "disciplinas": [
+        "FAJ",
+        "IDJ",
+        "PROT",
+        "MA2D"
+      ],
+      "o_que_e": "Versão gratuita no navegador do console virtual PICO-8, com editor de código, sprites, mapas e sons.",
+      "foco": "Ferramenta de autoria com limites fixos (128x128, 16 cores) para prototipar e ensinar Lua.",
+      "link": "https://www.pico-8-edu.com",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "PICO-8 (Lua)",
+      "obs": "Não exporta jogos; para isso é preciso a versão paga.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "minecraft-classic",
+      "nome": "Minecraft Classic",
+      "eixo": "E5",
+      "disciplinas": [
+        "PROT",
+        "CDG",
+        "ACJ"
+      ],
+      "o_que_e": "Versão de 2009 do Minecraft no navegador, modo criativo com 32 blocos e até 10 jogadores.",
+      "foco": "Comparar o protótipo inicial com o jogo atual e discutir evolução de escopo.",
+      "link": "https://classic.minecraft.net",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "Somente navegador de computador.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "luanti-antigo-minetest",
+      "nome": "Luanti (antigo Minetest)",
+      "eixo": "E5",
+      "disciplinas": [
+        "IMG",
+        "FAJ",
+        "TPJ",
+        "IDJ"
+      ],
+      "o_que_e": "Motor de jogos voxel em C++ em que jogos e mods são escritos em Lua.",
+      "foco": "Separação entre motor e conteúdo, criação de mods e servidor multiplayer próprio.",
+      "link": "https://www.luanti.org",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Open source",
+      "feito_com": "C++ / Lua",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "supertuxkart",
+      "nome": "SuperTuxKart",
+      "eixo": "E5",
+      "disciplinas": [
+        "MA3D",
+        "IMG",
+        "FIS",
+        "ACJ"
+      ],
+      "o_que_e": "Corrida de kart 3D com modelos e pistas abertos e multiplayer online.",
+      "foco": "Pipeline de arte 3D a partir de arquivos Blender abertos e física de veículos.",
+      "link": "https://supertuxkart.net",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android"
+      ],
+      "acesso": "Download médio",
+      "modelo": "Open source",
+      "feito_com": "C++ (motor próprio)",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "0-a-d",
+      "nome": "0 A.D.",
+      "eixo": "E5",
+      "disciplinas": [
+        "IAJ",
+        "MA3D",
+        "ACJ",
+        "OTM"
+      ],
+      "o_que_e": "Estratégia em tempo real histórica com motor próprio e IA escrita em JavaScript.",
+      "foco": "IA de estratégia, pathfinding, sincronização multiplayer e assets 3D com licença livre.",
+      "link": "https://play0ad.com",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download médio",
+      "modelo": "Open source",
+      "feito_com": "Pyrogenesis (C++ / JavaScript)",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "roblox-com-roblox-studio",
+      "nome": "Roblox (com Roblox Studio)",
+      "eixo": "E5",
+      "disciplinas": [
+        "FAJ",
+        "EMP",
+        "TE",
+        "DC"
+      ],
+      "o_que_e": "Plataforma de jogos criados por usuários, com editor próprio e linguagem Luau.",
+      "foco": "Ferramenta de autoria, economia de criadores, moderação de conteúdo e regras do ECA Digital.",
+      "link": "https://create.roblox.com",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "Luau",
+      "obs": "Interação com desconhecidos e compras no app; o Studio roda no computador.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "elevator-saga",
+      "nome": "Elevator Saga",
+      "eixo": "E6",
+      "disciplinas": [
+        "ATP",
+        "LMC",
+        "OTM"
+      ],
+      "o_que_e": "O jogador programa elevadores em JavaScript para transportar pessoas dentro de metas.",
+      "foco": "Algoritmos de escalonamento, eventos e callbacks, otimização sob restrições.",
+      "link": "https://play.elevatorsaga.com",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Open source",
+      "feito_com": "JavaScript",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "untrusted",
+      "nome": "Untrusted",
+      "eixo": "E6",
+      "disciplinas": [
+        "ATP",
+        "LMC"
+      ],
+      "o_que_e": "Aventura em que o jogador altera o código JavaScript da própria fase para escapar.",
+      "foco": "Leitura e modificação de código, depuração e raciocínio lógico.",
+      "link": "https://alexnisnevich.github.io/untrusted/",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Open source",
+      "feito_com": "JavaScript",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "lightbot-code-hour",
+      "nome": "Lightbot: Code Hour",
+      "eixo": "E6",
+      "disciplinas": [
+        "LMC",
+        "ATP"
+      ],
+      "o_que_e": "Puzzle de programar um robô com comandos, procedimentos e laços (20 fases).",
+      "foco": "Sequência, procedimentos e recursão para quem está começando.",
+      "link": "https://lightbot.com",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "A versão web antiga dependia de Flash; usar os apps.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "codingame",
+      "nome": "CodinGame",
+      "eixo": "E6",
+      "disciplinas": [
+        "ATP",
+        "IAJ",
+        "TPJ"
+      ],
+      "o_que_e": "Desafios de programação em formato de jogo e competições de bots em várias linguagens.",
+      "foco": "Algoritmos aplicados e bots competitivos (IA) em qualquer linguagem.",
+      "link": "https://www.codingame.com",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "Exige criar conta; tem plano pago opcional.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "robocode-tank-royale",
+      "nome": "Robocode Tank Royale",
+      "eixo": "E6",
+      "disciplinas": [
+        "POO",
+        "IAJ",
+        "ATP"
+      ],
+      "o_que_e": "O jogador programa tanques-robô que lutam sozinhos na arena (Java, C#, Python).",
+      "foco": "Herança e eventos (POO), máquinas de estado e mira preditiva.",
+      "link": "https://robocode-dev.github.io/tank-royale/",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Open source",
+      "feito_com": "Kotlin / Java",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "shattered-pixel-dungeon",
+      "nome": "Shattered Pixel Dungeon",
+      "eixo": "E6",
+      "disciplinas": [
+        "POO",
+        "TPJ",
+        "MSL",
+        "MA2D"
+      ],
+      "o_que_e": "Roguelike por turnos em pixel art com código aberto em Java.",
+      "foco": "Hierarquia de classes de itens e inimigos, balanceamento e pixel art legível.",
+      "link": "https://shatteredpixel.com/shatteredpd/",
+      "link_alt": "https://github.com/00-Evan/shattered-pixel-dungeon",
+      "plataformas": [
+        "Desktop",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Open source",
+      "feito_com": "Java (libGDX)",
+      "obs": "Sem anúncios; a doação libera só itens cosméticos.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "lichess",
+      "nome": "Lichess",
+      "eixo": "E6",
+      "disciplinas": [
+        "IAJ",
+        "AN",
+        "ACJ",
+        "BD"
+      ],
+      "o_que_e": "Plataforma de xadrez online, sem anúncios, com análise de partidas pelo Stockfish.",
+      "foco": "Busca em árvore (minimax, poda alfa-beta), base pública de partidas e servidor em tempo real.",
+      "link": "https://lichess.org",
+      "link_alt": "https://database.lichess.org",
+      "plataformas": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Open source",
+      "feito_com": "Scala",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "the-battle-for-wesnoth",
+      "nome": "The Battle for Wesnoth",
+      "eixo": "E6",
+      "disciplinas": [
+        "IAJ",
+        "MSL",
+        "FAJ"
+      ],
+      "o_que_e": "Estratégia por turnos em grade hexagonal com campanhas escritas pela comunidade.",
+      "foco": "IA por turnos, editor de mapas e linguagem de script própria (WML e Lua).",
+      "link": "https://www.wesnoth.org",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download médio",
+      "modelo": "Open source",
+      "feito_com": "C++ / WML / Lua",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "infinite-craft",
+      "nome": "Infinite Craft",
+      "eixo": "E6",
+      "disciplinas": [
+        "FIA",
+        "TE",
+        "BD"
+      ],
+      "o_que_e": "Jogo de combinar elementos em que os resultados são gerados por um modelo de linguagem (LLM).",
+      "foco": "Comparar com Little Alchemy 2: conteúdo gerado por IA, cache de resultados e custo de servidor.",
+      "link": "https://neal.fun/infinite-craft/",
+      "link_alt": "",
+      "plataformas": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "Web + Llama (LLM)",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "quick-draw",
+      "nome": "Quick, Draw!",
+      "eixo": "E6",
+      "disciplinas": [
+        "FIA",
+        "TE",
+        "PPD"
+      ],
+      "o_que_e": "O jogador desenha e uma rede neural tenta adivinhar; os desenhos formam um conjunto de dados aberto.",
+      "foco": "Classificação com redes neurais, coleta de dados de jogadores e consentimento.",
+      "link": "https://quickdraw.withgoogle.com",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "slither-io",
+      "nome": "slither.io",
+      "eixo": "E7",
+      "disciplinas": [
+        "ACJ",
+        "PROT",
+        "EMP"
+      ],
+      "o_que_e": "Multiplayer massivo de cobras no navegador.",
+      "foco": "Servidor autoritativo, interpolação de movimento e escopo mínimo com alcance grande.",
+      "link": "https://slither.io",
+      "link_alt": "",
+      "plataformas": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Gratuito",
+      "feito_com": "",
+      "obs": "Tem anúncios.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "krunker-io",
+      "nome": "Krunker.io",
+      "eixo": "E7",
+      "disciplinas": [
+        "ACJ",
+        "OTM"
+      ],
+      "o_que_e": "FPS multiplayer que roda no navegador.",
+      "foco": "Comunicação em tempo real no navegador e otimização gráfica para hardware simples.",
+      "link": "https://krunker.io",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Free-to-play",
+      "feito_com": "",
+      "obs": "Violência e chat com desconhecidos.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "pokemon-go",
+      "nome": "Pokémon GO",
+      "eixo": "E7",
+      "disciplinas": [
+        "TE",
+        "PPD",
+        "AN"
+      ],
+      "o_que_e": "Jogo de geolocalização com realidade aumentada.",
+      "foco": "Realidade aumentada e GPS, dados de localização (privacidade) e eventos ao vivo guiados por métricas.",
+      "link": "https://pokemongo.com",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "Unity",
+      "obs": "Coleta localização; tem compras no app.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "among-us",
+      "nome": "Among Us",
+      "eixo": "E7",
+      "disciplinas": [
+        "EMP",
+        "GPSE",
+        "ACJ"
+      ],
+      "o_que_e": "Dedução social multiplayer de uma equipe pequena que virou sucesso dois anos após o lançamento.",
+      "foco": "Escalar servidores depois de viralizar, decisões de roadmap e caso de empreendedorismo indie.",
+      "link": "https://www.innersloth.com/games/among-us/",
+      "link_alt": "",
+      "plataformas": [
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "Unity",
+      "obs": "Gratuito no mobile; pago no PC.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "albion-online",
+      "nome": "Albion Online",
+      "eixo": "E7",
+      "disciplinas": [
+        "BD",
+        "ACJ",
+        "SIG",
+        "AN"
+      ],
+      "o_que_e": "MMO com economia controlada pelos jogadores e servidor compartilhado entre PC e mobile.",
+      "foco": "Persistência de inventários, mercado entre jogadores e jogo multiplataforma.",
+      "link": "https://albiononline.com",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "Unity",
+      "obs": "Chat com desconhecidos; tem compras no jogo.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "openttd",
+      "nome": "OpenTTD",
+      "eixo": "E7",
+      "disciplinas": [
+        "SIG",
+        "GP",
+        "OTM",
+        "MSL"
+      ],
+      "o_que_e": "Simulação de empresa de transportes; recriação aberta do Transport Tycoon Deluxe.",
+      "foco": "Gestão de recursos, relatórios financeiros e gráficos da empresa, simulação de larga escala.",
+      "link": "https://www.openttd.org",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Open source",
+      "feito_com": "C++",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "factorio-demo",
+      "nome": "Factorio (demo)",
+      "eixo": "E7",
+      "disciplinas": [
+        "OTM",
+        "MSL",
+        "GPSE"
+      ],
+      "o_que_e": "Demo gratuita do jogo de automação; o blog semanal dos desenvolvedores (Friday Facts) documenta otimização e decisões.",
+      "foco": "Otimização de simulação em larga escala e devlog como prática de gestão transparente.",
+      "link": "https://store.steampowered.com/app/452280/Factorio_Demo/",
+      "link_alt": "https://factorio.com/blog/",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download médio",
+      "modelo": "Demo gratuita",
+      "feito_com": "C++ / Lua",
+      "obs": "Exige conta Steam.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "friday-night-funkin",
+      "nome": "Friday Night Funkin'",
+      "eixo": "E8",
+      "disciplinas": [
+        "AUD",
+        "MA2D",
+        "TPJ",
+        "PROT"
+      ],
+      "o_que_e": "Jogo de ritmo feito na Ludum Dare 47 com código aberto.",
+      "foco": "Sincronização entre áudio e jogo, animação por spritesheet e código aberto em HaxeFlixel.",
+      "link": "https://ninja-muffin24.itch.io/funkin",
+      "link_alt": "https://github.com/FunkinCrew/Funkin",
+      "plataformas": [
+        "Web",
+        "Desktop",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Open source",
+      "feito_com": "HaxeFlixel",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "osu",
+      "nome": "osu!",
+      "eixo": "E8",
+      "disciplinas": [
+        "AUD",
+        "TPJ",
+        "AN"
+      ],
+      "o_que_e": "Jogo de ritmo com fases (mapas) criadas pela comunidade e cliente de código aberto.",
+      "foco": "Latência de áudio, editor de mapas e API pública de estatísticas.",
+      "link": "https://osu.ppy.sh",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop"
+      ],
+      "acesso": "Download leve",
+      "modelo": "Open source",
+      "feito_com": "C# (osu!framework)",
+      "obs": "",
+      "origem": "sugestao"
+    },
+    {
+      "id": "brawlhalla",
+      "nome": "Brawlhalla",
+      "eixo": "E8",
+      "disciplinas": [
+        "MA2D",
+        "ACJ",
+        "DIV"
+      ],
+      "o_que_e": "Luta em plataforma 2D com partidas entre PC, consoles e celulares.",
+      "foco": "Animação 2D de personagens, hitboxes e jogo multiplataforma.",
+      "link": "https://www.brawlhalla.com",
+      "link_alt": "",
+      "plataformas": [
+        "Desktop",
+        "Android",
+        "iOS"
+      ],
+      "acesso": "Mobile",
+      "modelo": "Free-to-play",
+      "feito_com": "",
+      "obs": "Vende itens cosméticos, incluindo itens aleatórios.",
+      "origem": "sugestao"
+    },
+    {
+      "id": "incredibox-demo-web",
+      "nome": "Incredibox (demo web)",
+      "eixo": "E8",
+      "disciplinas": [
+        "AUD",
+        "MA2D",
+        "DIV"
+      ],
+      "o_que_e": "Criação musical arrastando sons para personagens animados.",
+      "foco": "Camadas de áudio em loop, sincronia entre animação e som e interface sem texto.",
+      "link": "https://www.incredibox.com/demo/",
+      "link_alt": "",
+      "plataformas": [
+        "Web"
+      ],
+      "acesso": "Navegador",
+      "modelo": "Demo gratuita",
+      "feito_com": "",
+      "obs": "Demo gratuita no navegador do computador; os apps completos são pagos.",
+      "origem": "sugestao"
+    }
+  ],
+  "config": {
+    "repo": "https://github.com/cogna-docentesti/acervo-jogos-digitais",
+    "formulario": ""
+  },
+  "roteiro": [
+    [
+      "Identificação",
+      "Nome do jogo, plataforma usada e tempo jogado."
+    ],
+    [
+      "Loop principal",
+      "Em uma frase: o que o jogador faz repetidamente e o que ganha com isso?"
+    ],
+    [
+      "Regras e sistemas",
+      "Quais regras ou sistemas criam o desafio? Como eles se influenciam?"
+    ],
+    [
+      "Como o jogo ensina",
+      "O jogo explica as mecânicas com texto, ou o jogador aprende jogando? Cite um momento."
+    ],
+    [
+      "Interface e acessibilidade",
+      "O que a interface comunica bem? Que barreiras de acessibilidade você encontrou?"
+    ],
+    [
+      "Ligação com a disciplina",
+      "Que conceito da disciplina aparece no jogo? Dê um exemplo concreto."
+    ],
+    [
+      "Proposta de mudança",
+      "Se você estivesse na equipe, o que mudaria e por quê?"
+    ]
+  ]
+}
