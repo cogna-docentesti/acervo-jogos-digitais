@@ -5,41 +5,49 @@
   "eixos": [
     {
       "id": "E1",
+      "curto": "Game Design",
       "nome": "Game Design, Mecânicas e Física",
       "origem": "proposta"
     },
     {
       "id": "E2",
+      "curto": "Level Design",
       "nome": "Level Design, Puzzles e Tutoriais Invisíveis",
       "origem": "proposta"
     },
     {
       "id": "E3",
+      "curto": "Narrativa e Arte",
       "nome": "Narrativa Interativa e Direção de Arte",
       "origem": "proposta"
     },
     {
       "id": "E4",
+      "curto": "UX e Jogos Sérios",
       "nome": "UX/UI, Acessibilidade e Jogos Sérios",
       "origem": "proposta"
     },
     {
       "id": "E5",
+      "curto": "Engines",
       "nome": "Demos Técnicas de Engines (Unreal, Unity, Godot)",
       "origem": "proposta"
     },
     {
       "id": "E6",
+      "curto": "Programação e IA",
       "nome": "Programação, Algoritmos e IA",
       "origem": "novo"
     },
     {
       "id": "E7",
+      "curto": "Multiplayer e Dados",
       "nome": "Multiplayer, Dados, Negócios e Otimização",
       "origem": "novo"
     },
     {
       "id": "E8",
+      "curto": "Áudio e Animação",
       "nome": "Áudio, Ritmo e Animação",
       "origem": "novo"
     }
