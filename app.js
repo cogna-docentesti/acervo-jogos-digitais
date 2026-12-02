@@ -80,18 +80,38 @@
   }
 
   // ---------- render ----------
+  var ICONES = {
+    jogos: '<path d="M6.5 8h11A4.5 4.5 0 0 1 22 12.5v.5a4 4 0 0 1-7.2 2.4L14 14.5h-4l-.8.9A4 4 0 0 1 2 13v-.5A4.5 4.5 0 0 1 6.5 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    web: '<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="2"/>',
+    eixos: '<path d="M12 3 3 8l9 5 9-5-9-5zM3 13l9 5 9-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    disc: '<path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'
+  };
+  function icone(nome) {
+    var s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    s.setAttribute("viewBox", "0 0 24 24");
+    s.setAttribute("width", "18");
+    s.setAttribute("height", "18");
+    s.setAttribute("aria-hidden", "true");
+    s.innerHTML = ICONES[nome];
+    return s;
+  }
+
   function renderNumeros() {
     var nav = A.jogos.filter(function (j) { return j.acesso === "Navegador"; }).length;
     var itens = [
-      ["Jogos no acervo", A.jogos.length],
-      ["Rodam no navegador", nav],
-      ["Eixos temáticos", A.eixos.length],
-      ["Disciplinas atendidas", A.disciplinas.length]
+      ["jogos", "Jogos", A.jogos.length],
+      ["web", "No navegador", nav],
+      ["eixos", "Eixos", A.eixos.length],
+      ["disc", "Disciplinas", A.disciplinas.length]
     ];
-    var dl = $("#numeros");
-    dl.innerHTML = "";
+    var ul = $("#numeros");
+    ul.innerHTML = "";
     itens.forEach(function (it) {
-      dl.appendChild(el("div", null, [el("dt", { text: it[0] }), el("dd", { text: String(it[1]) })]));
+      var li = el("li");
+      li.appendChild(icone(it[0]));
+      li.appendChild(document.createTextNode(it[1] + " "));
+      li.appendChild(el("strong", { text: String(it[2]) }));
+      ul.appendChild(li);
     });
   }
 
@@ -115,8 +135,7 @@
     g.appendChild(ac);
     for (var s = 1; s <= 5; s++) {
       var col = el("div", { class: "sem" });
-      var h = el("h3", { text: s + "º semestre " });
-      h.appendChild(el("span", { text: "S" + s }));
+      var h = el("h3", { text: s + "º semestre" });
       col.appendChild(h);
       var grupoAtual = null;
       A.disciplinas.filter(function (d) { return d.semestre === s; })
@@ -133,13 +152,13 @@
     var box = $("#eixos");
     box.innerHTML = "";
     var todos = el("button", { type: "button", class: "eixo-btn", "aria-pressed": String(!estado.eixo) },
-      [el("span", { text: "Todos os eixos" })]);
+      [el("span", { text: "Todos" })]);
     todos.addEventListener("click", function () { estado.eixo = ""; atualizar(true); });
     box.appendChild(todos);
-    A.eixos.forEach(function (e, i) {
+    A.eixos.forEach(function (e) {
       var n = A.jogos.filter(function (j) { return j.eixo === e.id && passa(j, "eixo"); }).length;
-      var b = el("button", { type: "button", class: "eixo-btn", "aria-pressed": String(estado.eixo === e.id), style: "--c: var(--" + e.id + ")" },
-        [el("span", { class: "bola" }), el("span", { text: (i + 1) + ". " + e.nome }), el("span", { class: "q", text: String(n) })]);
+      var b = el("button", { type: "button", class: "eixo-btn", "aria-pressed": String(estado.eixo === e.id), title: e.nome },
+        [el("span", { text: e.curto || e.nome }), el("span", { class: "q", text: String(n) })]);
       b.addEventListener("click", function () { estado.eixo = estado.eixo === e.id ? "" : e.id; atualizar(true); });
       box.appendChild(b);
     });
@@ -189,8 +208,7 @@
     lista.forEach(function (j) {
       var c = tpl.content.firstElementChild.cloneNode(true);
       var eixo = eixoPorId[j.eixo];
-      c.style.setProperty("--c", "var(--" + j.eixo + ")");
-      c.id = "jogo-" + j.id;
+            c.id = "jogo-" + j.id;
       c.querySelector(".eixo-rotulo").textContent = (A.eixos.indexOf(eixo) + 1) + ". " + eixo.nome;
       var ac = c.querySelector(".acesso");
       ac.textContent = j.acesso;
@@ -209,11 +227,11 @@
         b.addEventListener("click", function () { estado.disc = cod; atualizar(true); });
         ul.appendChild(el("li", null, [b]));
       });
-      var a = c.querySelector(".btn");
+      var a = c.querySelector(".btn-primario");
       a.href = j.link;
-      a.textContent = j.acesso === "Navegador" ? "Jogar no navegador" : "Abrir página do jogo";
+      a.textContent = j.acesso === "Navegador" ? "Jogar no navegador" : "Ver jogo";
       a.setAttribute("aria-label", a.textContent + ": " + j.nome);
-      if (j.link_alt) { var alt = c.querySelector(".alt"); alt.hidden = false; alt.href = j.link_alt; }
+      if (j.link_alt) { var alt = c.querySelector(".link-alt"); alt.hidden = false; alt.href = j.link_alt; }
       box.appendChild(c);
     });
   }
@@ -223,7 +241,7 @@
     return l.map(function (j, i) { return [j, i]; }).sort(function (a, b) {
       var ea = a[0].eixo.localeCompare(b[0].eixo);
       if (ea) return ea;
-      var pa = (PRIOR[a[0].acesso] || 9) - (PRIOR[b[0].acesso] || 9);
+      var pa = (a[0].acesso in PRIOR ? PRIOR[a[0].acesso] : 9) - (b[0].acesso in PRIOR ? PRIOR[b[0].acesso] : 9);
       return pa || a[1] - b[1];
     }).map(function (x) { return x[0]; });
   }
@@ -240,6 +258,7 @@
     if (estado.disc) t = discPorCodigo[estado.disc].nome;
     else if (estado.eixo) t = eixoPorId[estado.eixo].nome;
     $("#res-titulo").textContent = t;
+    $("#res-eixo").textContent = estado.disc ? (discPorCodigo[estado.disc].semestre ? discPorCodigo[estado.disc].semestre + "º semestre" : "Transversal") + (estado.eixo ? " · " + eixoPorId[estado.eixo].nome : "") : (estado.eixo ? "Eixo " + (A.eixos.indexOf(eixoPorId[estado.eixo]) + 1) : "Todos os eixos");
     var navs = lista.filter(function (j) { return j.acesso === "Navegador"; }).length;
     $("#res-dica").textContent = lista.length + (lista.length === 1 ? " jogo" : " jogos") +
       (lista.length ? " · " + navs + " no navegador" : "");
@@ -263,11 +282,11 @@
     }
   }
 
-  function irParaResultados() {
+  function irParaResultados(imediato) {
     var alvo = $("#resultados");
-    var barra = document.querySelector(".filtros-barra");
+    var barra = document.querySelector(".painel-filtros");
     var y = alvo.getBoundingClientRect().top + window.scrollY - (barra && getComputedStyle(barra).position === "sticky" ? barra.offsetHeight : 0) - 8;
-    window.scrollTo({ top: y, behavior: "smooth" });
+    window.scrollTo({ top: y, behavior: imediato ? "instant" : "smooth" });
   }
 
   function toast(msg) {
@@ -321,14 +340,17 @@
     renderNumeros();
     renderRoteiro();
     atualizar(false);
-    if (location.search) setTimeout(irParaResultados, 50);
+    if (location.search) {
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      var ir = function () { irParaResultados(true); };
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(ir); else setTimeout(ir, 50);
+    }
   }
 
   if (window.ACERVO) iniciar(window.ACERVO);
   else fetch("acervo.json", { cache: "no-cache" })
     .then(function (r) { return r.json(); })
-    .then(iniciar)
-    .catch(function () {
+    .then(iniciar, function () {
       $("#cards").innerHTML = '<p class="vazio">Não foi possível carregar acervo.json. Abra o site por um servidor (GitHub Pages ou servidor local).</p>';
     });
 })();

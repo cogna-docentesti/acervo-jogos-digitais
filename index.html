@@ -5,65 +5,80 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Acervo de Jogos Digitais | CST em Jogos Digitais</title>
   <meta name="description" content="Acervo de jogos gratuitos (navegador, mobile e desktop) organizado por eixo temático e por disciplina do CST em Jogos Digitais.">
+  <meta name="theme-color" content="#6D28D9">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231d1b26'/%3E%3Crect x='3' y='6' width='4' height='4' fill='%23ffb000'/%3E%3Crect x='9' y='4' width='2' height='2' fill='%23ff5d73'/%3E%3Crect x='11' y='8' width='2' height='2' fill='%2338b6ff'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236D28D9'/%3E%3Cpath d='M9 13h14a4 4 0 0 1 4 4v1a4 4 0 0 1-7 2.6L19 19h-6l-1 1.6A4 4 0 0 1 5 18v-1a4 4 0 0 1 4-4z' fill='%23F5F0E8'/%3E%3C/svg%3E">
 </head>
 <body>
   <a class="skip" href="#resultados">Pular para os jogos</a>
 
-  <header class="topo">
-    <div class="wrap topo-grid">
-      <div>
-        <p class="sobretitulo">CST em Jogos Digitais · EAD 100% online</p>
-        <h1>Acervo de Jogos Digitais</h1>
-        <p class="lead">Jogos e demos gratuitos, com prioridade para os que rodam no navegador ou em hardware simples, organizados por eixo temático e ligados às disciplinas da matriz.</p>
-        <nav class="atalhos" aria-label="Seções">
-          <a href="#mapa">Mapa da matriz</a>
-          <a href="#resultados">Jogos</a>
-          <a href="#roteiro">Roteiro pós-jogo</a>
-          <a href="#uso">Como usar e manter</a>
-        </nav>
-      </div>
-      <dl class="numeros" id="numeros" aria-live="polite"></dl>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="marca" href="./">
+        <span class="marca-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M6.5 8h11A4.5 4.5 0 0 1 22 12.5v.5a4 4 0 0 1-7.2 2.4L14 14.5h-4l-.8.9A4 4 0 0 1 2 13v-.5A4.5 4.5 0 0 1 6.5 8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7 10.5v3M5.5 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="11" r="1" fill="currentColor"/><circle cx="18.5" cy="13" r="1" fill="currentColor"/></svg>
+        </span>
+        <span class="marca-nome">Acervo de Jogos Digitais</span>
+      </a>
+      <span class="marca-sub">CST em Jogos Digitais · EAD</span>
+      <ul class="hud" id="numeros" aria-label="Resumo do acervo"></ul>
     </div>
   </header>
+
+  <section class="intro">
+    <div class="wrap intro-in">
+      <p class="lead">Jogos e demos gratuitos, com prioridade para os que rodam no navegador ou em computador simples. Cada jogo está ligado a um eixo temático e às disciplinas da matriz.</p>
+      <nav class="atalhos" aria-label="Seções">
+        <a href="#mapa">Mapa da matriz</a>
+        <a href="#resultados">Jogos</a>
+        <a href="#roteiro">Roteiro pós-jogo</a>
+        <a href="#uso">Como usar e manter</a>
+      </nav>
+    </div>
+  </section>
 
   <main>
     <section id="mapa" class="wrap secao">
       <div class="secao-cab">
         <h2>Mapa da matriz</h2>
-        <p>Clique em uma disciplina para ver os jogos ligados a ela. O número indica quantos jogos o acervo tem para a disciplina.</p>
+        <p>Clique em uma disciplina para ver os jogos ligados a ela. O número mostra quantos jogos o acervo tem para cada uma.</p>
       </div>
       <div class="mapa" id="mapa-grid"></div>
     </section>
 
-    <section class="filtros-barra" aria-label="Filtros">
-      <div class="wrap">
-        <div class="eixos" id="eixos" role="group" aria-label="Eixo temático"></div>
-        <div class="filtros-linha">
+    <div class="painel-filtros">
+      <nav class="navbar" aria-label="Eixo temático">
+        <div class="wrap navbar-in" id="eixos" role="group"></div>
+      </nav>
+      <div class="filtros">
+        <div class="wrap filtros-in">
           <label class="busca">
             <span class="sr">Buscar</span>
-            <input id="busca" type="search" placeholder="Buscar jogo, mecânica, tecnologia…" autocomplete="off">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input id="busca" type="search" placeholder="Buscar jogo, mecânica, tecnologia" autocomplete="off">
           </label>
           <div class="seg" id="acesso" role="group" aria-label="Forma de acesso"></div>
           <div class="seg" id="plataforma" role="group" aria-label="Plataforma"></div>
         </div>
-        <div class="ativos" id="ativos"></div>
+        <div class="wrap ativos" id="ativos"></div>
       </div>
-    </section>
+    </div>
 
     <section id="resultados" class="wrap secao" tabindex="-1">
       <div class="res-cab">
-        <h2 id="res-titulo">Jogos</h2>
+        <div>
+          <p class="res-eixo" id="res-eixo"></p>
+          <h2 id="res-titulo">Jogos</h2>
+          <p class="res-dica" id="res-dica"></p>
+        </div>
         <div class="res-acoes">
-          <button type="button" class="btn-sec" id="copiar">Copiar link desta seleção</button>
-          <button type="button" class="btn-sec" id="csv">Baixar CSV</button>
+          <button type="button" class="btn btn-destaque" id="copiar">Copiar link desta seleção</button>
+          <button type="button" class="btn btn-contorno" id="csv">Baixar CSV</button>
         </div>
       </div>
-      <p class="res-dica" id="res-dica"></p>
       <div class="cards" id="cards"></div>
     </section>
 
@@ -81,12 +96,12 @@
         <h2>Como usar e manter</h2>
       </div>
       <div class="uso-grid">
-        <article class="uso-card">
+        <article class="painel">
           <h3>No AVA e no plano de ensino</h3>
-          <p>Cada disciplina tem um link próprio. Clique na disciplina no mapa, use “Copiar link desta seleção” e cole no AVA, no plano de ensino ou na mensagem de abertura da disciplina, para que os alunos recebam os jogos no início e não só na live de revisão.</p>
+          <p>Cada disciplina tem um link próprio. Clique na disciplina no mapa, use “Copiar link desta seleção” e cole no AVA, no plano de ensino ou na mensagem de abertura, para que os alunos recebam os jogos no início da disciplina.</p>
           <p class="exemplo">Exemplo: <code id="exemplo-link"></code></p>
         </article>
-        <article class="uso-card">
+        <article class="painel">
           <h3>Revisão semestral</h3>
           <ol>
             <li>Abrir cada link e confirmar que o jogo continua gratuito e disponível.</li>
@@ -95,19 +110,19 @@
             <li>Atualizar a data de verificação no arquivo de dados.</li>
           </ol>
         </article>
-        <article class="uso-card">
+        <article class="painel">
           <h3>Sugerir ou editar um jogo</h3>
           <p>Os dados ficam no arquivo <code>acervo.json</code> do repositório. Docentes podem abrir uma sugestão pelo formulário de issues ou editar o arquivo direto no GitHub. O site se atualiza sozinho após a alteração.</p>
-          <p><a id="link-repo" href="#">Abrir o repositório</a></p>
+          <p><a id="link-repo" href="https://github.com/cogna-docentesti/acervo-jogos-digitais">Abrir o repositório</a></p>
         </article>
-        <article class="uso-card">
+        <article class="painel">
           <h3>Legenda</h3>
           <ul class="legenda">
             <li><span class="tag acesso-Navegador">Navegador</span> roda direto no navegador, sem instalar.</li>
             <li><span class="tag acesso-Mobile">Mobile</span> app gratuito para celular.</li>
             <li><span class="tag acesso-Download-leve">Download leve</span> instalação pequena, roda em computador simples.</li>
             <li><span class="tag acesso-Download-medio">Download médio</span> exige mais espaço ou placa de vídeo simples.</li>
-            <li><span class="aviso-mini">!</span> ponto de atenção: compras no app, anúncios, chat com desconhecidos ou conteúdo sensível.</li>
+            <li><span class="aviso-mini" aria-hidden="true">!</span> ponto de atenção: compras no app, anúncios, chat com desconhecidos ou conteúdo sensível.</li>
           </ul>
         </article>
       </div>
@@ -124,7 +139,6 @@
 
   <template id="tpl-card">
     <article class="card">
-      <div class="card-faixa"></div>
       <div class="card-corpo">
         <div class="card-topo">
           <span class="eixo-rotulo"></span>
@@ -140,8 +154,8 @@
         <ul class="card-disc" aria-label="Disciplinas"></ul>
       </div>
       <div class="card-acoes">
-        <a class="btn" target="_blank" rel="noopener">Abrir jogo</a>
-        <a class="btn-link alt" target="_blank" rel="noopener" hidden>Link alternativo</a>
+        <a class="btn btn-primario" target="_blank" rel="noopener"></a>
+        <a class="link-alt" target="_blank" rel="noopener" hidden>Link alternativo</a>
       </div>
     </article>
   </template>
